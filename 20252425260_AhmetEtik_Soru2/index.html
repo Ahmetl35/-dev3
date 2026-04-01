@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepet hesapla</title>
+</head>
+<body>
+    <h2>Alışveriş Sepeti</h2>
+
+<form action="sepet_toplam.php" method="POST">
+
+    Ürün Adı:<br>
+    <input type="text" name="urun_adi" required><br><br>
+
+    Ürün Fiyatı:<br>
+    <input type="number" name="fiyat" step="0.01" required><br><br>
+
+    Adet:<br>
+    <input type="number" name="adet" required><br><br>
+
+    KDV (%):<br>
+    <input type="number" name="kdv" min="20" required><br><br>
+
+    İndirim Kodu:<br>
+    <input type="text" name="indirim"><br><br>
+
+    <button type="submit">Hesapla</button>
+</body>
+</html>
